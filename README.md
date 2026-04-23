@@ -1,2 +1,1 @@
-# solar-system-simulator
-simulation
+# glamour-beauty-3d-model
